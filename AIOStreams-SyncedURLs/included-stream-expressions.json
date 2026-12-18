@@ -4,7 +4,7 @@
     "enabled": true
   },
   {
-    "expression": "/*Movie ID Match - Year Filter Passthrough*/ queryType == 'movie' ? passthrough(idMatched(streams), 'Year') : []",
+    "expression": "/*Movie ID Match - Year Filter Passthrough*/ queryType == 'movie' ? passthrough(idMatched(streams), 'year') : []",
     "enabled": true
   }
 ]
